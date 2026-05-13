@@ -1,0 +1,45 @@
+dt,event_name,event_type,city,impact_level,source_note
+2022-01-01,PSG Ligue 1 home match (placeholder),football,Paris,medium,Seed placeholder — replace with fixture API when available
+2022-02-26,Six Nations France vs Scotland (Stade de France),rugby,Paris,high,France home fixture — Île-de-France crowd signal
+2022-05-22,Roland-Garros — opening Sunday,tennis,Paris,high,French Open seed window (approximate)
+2022-05-29,Roland-Garros — second Sunday,tennis,Paris,high,Major tennis attendance peak (approximate)
+2022-06-05,Roland-Garros — men's singles final (approx),tennis,Paris,high,Typical RG final Sunday window
+2022-07-24,Tour de France — Champs-Élysées finish,cycling,Paris,high,Grand finale stage in Paris
+2022-07-24,F1 French Grand Prix (TV audience spike),tv_sport,France,medium,Paul Ricard — national TV sport placeholder
+2022-09-14,PSG UEFA Champions League home (placeholder),football,Paris,high,Evening match crowd placeholder
+2022-10-02,PSG Ligue 1 home match (placeholder),football,Paris,medium,Seed placeholder
+2022-12-28,PSG winter friendly / cup window (placeholder),football,Paris,low,Off-season placeholder
+2023-02-26,Six Nations France vs Scotland,rugby,Paris,high,France home fixture
+2023-05-28,Roland-Garros — opening Sunday,tennis,Paris,high,Approximate RG start
+2023-06-04,Roland-Garros — second week Sunday,tennis,Paris,high,Semis / finals window
+2023-06-11,Roland-Garros — finals Sunday (approx),tennis,Paris,high,Typical RG final window
+2023-07-23,Tour de France — Champs-Élysées finish,cycling,Paris,high,Paris stage
+2023-07-23,F1 French Grand Prix (TV placeholder),tv_sport,France,medium,National broadcast placeholder
+2023-03-08,PSG UCL home leg (placeholder),football,Paris,high,Knockout placeholder
+2023-09-19,PSG UCL home leg (placeholder),football,Paris,high,Group stage placeholder
+2024-02-10,Six Nations France vs Ireland,rugby,Paris,high,France home fixture
+2024-05-26,Roland-Garros — opening Sunday,tennis,Paris,high,Official calendar approximate
+2024-06-02,Roland-Garros — second Sunday,tennis,Paris,high,Mid-tournament peak
+2024-06-09,Roland-Garros — men's final Sunday (approx),tennis,Paris,high,Finals weekend
+2024-07-21,Tour de France — Champs-Élysées finish,cycling,Paris,high,Paris finish
+2024-07-07,F1 French Grand Prix (TV placeholder),tv_sport,France,medium,TV-heavy weekend placeholder
+2024-04-10,PSG UCL quarter-final home (placeholder),football,Paris,high,Placeholder date
+2024-11-26,PSG UCL home (placeholder),football,Paris,medium,Placeholder
+2025-02-08,Six Nations France vs Scotland,rugby,Paris,high,France home fixture
+2025-05-25,Roland-Garros — opening Sunday,tennis,Paris,high,Approximate
+2025-06-01,Roland-Garros — second Sunday,tennis,Paris,high,Mid-tournament
+2025-06-08,Roland-Garros — finals Sunday (approx),tennis,Paris,high,Finals window
+2025-07-27,Tour de France — Champs-Élysées finish,cycling,Paris,high,Paris finish
+2025-07-06,F1 French GP / summer motorsport TV (placeholder),tv_sport,France,low,Broadcast placeholder
+2025-03-05,PSG UCL home (placeholder),football,Paris,high,Placeholder
+2025-10-01,Rugby World Cup warm-up / major rugby TV (placeholder),rugby,France,medium,National rugby TV placeholder
+2026-02-14,Six Nations France vs Ireland (approx),rugby,Paris,high,Fixture subject to official calendar
+2026-05-24,Roland-Garros — opening Sunday (approx),tennis,Paris,high,Update when ministry/sport calendar published
+2026-05-31,Roland-Garros — second Sunday (approx),tennis,Paris,high,Mid-tournament
+2026-06-07,Roland-Garros — finals Sunday (approx),tennis,Paris,high,Finals window
+2026-07-26,Tour de France — Paris finish (approx),cycling,Paris,high,Typical late-July Sunday — verify route
+2026-07-05,F1 / summer motorsport TV spike (placeholder),tv_sport,France,low,National TV placeholder
+2026-04-08,PSG UCL home (placeholder),football,Paris,high,Placeholder
+2023-10-28,Rugby World Cup 2023 final (Stade de France),rugby,Paris,high,Historic Paris-area final
+2024-07-26,Olympics opening ceremony (TV / national),tv_sport,France,high,Paris 2024 — national signal
+2024-08-11,Olympics closing weekend (TV / national),tv_sport,France,high,Paris 2024 — broad placeholder
